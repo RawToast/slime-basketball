@@ -1,0 +1,9 @@
+{
+  "name": "stiligame",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot ./src/main.ts",
+    "start": "bun ./src/main.ts"
+  }
+}
